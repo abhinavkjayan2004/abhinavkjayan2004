@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Abhinav K Jayan 👋
 
-<!--
-**abhinavkjayan2004/abhinavkjayan2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **B.Tech Electronics and Communication Engineering** student at **Government Engineering College Kozhikode**, working across **Embedded Systems, IoT, Software-Defined Radio (SDR), and Signal Processing**.
 
-Here are some ideas to get you started:
+- 📡 **Currently building:** 5.8 GHz SDR-based FMCW radar for non-contact vital sign detection (ADALM-Pluto SDR, GNU Radio, Python)
+- 🛠️ **Focus areas:** Embedded Firmware (C/C++, ESP32, Arduino), RF & SDR Prototyping, Digital Signal Processing, PCB & Antenna Design
+- 🎓 **Milestone:** GATE 2026 Qualified in Electronics & Communication Engineering (AIR 12,994)
+- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/abhinav-k-jayan)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack & Tools
+- **Languages:** C, Python, Verilog, Dart
+- **Embedded & Hardware:** ESP32, ESP32-CAM, Arduino, KiCad, LTSpice
+- **RF, SDR & Simulation:** ADALM-Pluto SDR, GNU Radio Companion, MATLAB / Simulink, CST Studio Suite
+- **App & Cloud:** Flutter, Firebase, MQTT, Git
+
+---
+
+### Projects
+1. **5.8 GHz SDR-Based FMCW Radar for Non-Contact Vital Sign Detection** — Built an FMCW radar prototype using an ADALM-Pluto SDR, GNU Radio Companion, and Python scripts to suppress static clutter and estimate respiratory and heart rates.
+2. **SDR-Based LoRa Signal Sniffer & Blind Spreading Factor Estimator** — Designed a LoRa sniffer and blind Spreading Factor estimation workflow in GNU Radio Companion using an ADALM-Pluto SDR paired with an ESP32 LoRa transmitter.
+3. **Smart Shopping Trolley & Companion Flutter App** — Developed a smart trolley system combining ESP32 / ESP32-CAM hardware control, MQTT messaging, Firebase authentication/Firestore billing, and a Flutter app that captures barcode snapshots from the video stream for client-side decoding.
+4. **DIY Horizontal-Axis Wind Turbine (HAWT) & 50 Hz Inverter System** — Converted a ceiling fan into a permanent magnet generator with neodymium magnets and 1 mm copper wire windings (~40–50 W in low wind), paired with a 12 V battery, regulator, auto-cutoff protection, and a CD4047 + IRFZ44N + 12-0-12 transformer 50 Hz inverter.
+5. **Automated Fish Feeder System** — Designed and bench-tested an automated fish feeder prototype for routine dispensing.
+6. **Intelligent Dead Reckoning Navigation System (SIH)** — Developed AI/ML dead reckoning navigation code (`sih_code.py`) as part of team `Error_404_GECK`.
